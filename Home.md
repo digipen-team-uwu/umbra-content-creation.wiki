@@ -7,5 +7,5 @@ If you are using TortoiseGit, go to the [TortoiseGit](https://github.com/digipen
 
 If you are using GitKraken, ask any programmer alive, I'm too lazy to write for GitKraken and it's so simple to use that I don't even want to bother explaining it.
 
-UWU
+UWU  
 OWO
